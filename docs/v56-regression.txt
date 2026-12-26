@@ -1,0 +1,201 @@
+=== smoke ===
+test_01_home_and_status (__main__.Smoke.test_01_home_and_status) ... ok
+test_02_date_filter (__main__.Smoke.test_02_date_filter) ... ok
+test_03_needs_facts (__main__.Smoke.test_03_needs_facts) ... ok
+test_04_invalid_claim (__main__.Smoke.test_04_invalid_claim) ... ok
+test_05_import_duplicate_delete (__main__.Smoke.test_05_import_duplicate_delete) ... ok
+test_06_invalid_upload (__main__.Smoke.test_06_invalid_upload) ... ok
+test_07_no_evidence_stream (__main__.Smoke.test_07_no_evidence_stream) ... ok
+test_08_model_unavailable (__main__.Smoke.test_08_model_unavailable) ... ok
+test_09_snapshot_and_preview (__main__.Smoke.test_09_snapshot_and_preview) ... ok
+test_10_scope_unknown_date (__main__.Smoke.test_10_scope_unknown_date) ... ok
+test_11_reject_reversed_dates (__main__.Smoke.test_11_reject_reversed_dates) ... ok
+test_12_document_task (__main__.Smoke.test_12_document_task) ... ok
+test_13_origin_guard (__main__.Smoke.test_13_origin_guard) ... ok
+test_14_cross_year (__main__.Smoke.test_14_cross_year) ... ok
+test_15_metadata_update (__main__.Smoke.test_15_metadata_update) ... ok
+test_16_explicit_scope_conflict (__main__.Smoke.test_16_explicit_scope_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.466s
+
+OK
+=== v5_knowledge ===
+test_01_corpus (__main__.V5.test_01_corpus) ... ok
+test_02_year_query (__main__.V5.test_02_year_query) ... ok
+test_03_year_fallback (__main__.V5.test_03_year_fallback) ... ok
+test_04_latest (__main__.V5.test_04_latest) ... ok
+test_05_event_publication_separation (__main__.V5.test_05_event_publication_separation) ... ok
+test_06_strict_scope (__main__.V5.test_06_strict_scope) ... ok
+test_07_general_route (__main__.V5.test_07_general_route) ... ok
+test_08_pack_rights_duplicate (__main__.V5.test_08_pack_rights_duplicate) ... ok
+test_09_seed_idempotent (__main__.V5.test_09_seed_idempotent) ... ok
+test_10_large_fts_shortlist (__main__.V5.test_10_large_fts_shortlist) ... ok
+test_11_missing_year (__main__.V5.test_11_missing_year) ... ok
+test_12_topic_events (__main__.V5.test_12_topic_events) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.401s
+
+OK
+Coverage: {"formal_documents": 56, "categories": {"基础理论": 3, "中国国防历史": 3, "世界国防历史": 2, "法律法规": 4, "国防教育": 9, "科技科普": 2, "国家安全教育": 5, "国际安全知识": 4, "国防文化": 5, "年度公开事件": 14, "公共安全教育": 3, "教学研究": 2}, "event_years": {"1945": 2, "2001": 2, "2002": 1, "2007": 1, "2009": 1, "2014": 2, "2015": 1, "2016": 1, "2018": 1, "2019": 3, "2020": 3, "2023": 2, "2024": 8, "2025": 15, "2026": 13}, "latest_known_publication": "2026-12-14", "starter_reviewed_on": "2026-12-17", "note": "数量和时间覆盖并不代表知识完整。来源摘要不是原文；未自动联网抓取。"}
+=== v502_year_queries ===
+test_explicit_scope (__main__.Annual.test_explicit_scope) ... ok
+test_missing_year (__main__.Annual.test_missing_year) ... ok
+test_no_annual_false_positive (__main__.Annual.test_no_annual_false_positive) ... ok
+test_release (__main__.Annual.test_release) ... ok
+test_short_and_paraphrase (__main__.Annual.test_short_and_paraphrase) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.312s
+
+OK
+2025年发生了什么 10
+2025年发生了什么？ 10
+2025年发生了哪些 10
+2025年发生了什么事 10
+2025年都发生了什么 10
+2025年发生什么 10
+2025年有什么重要的事情 10
+请问2025年发生了什么呢 10
+2025年大事记 10
+回顾2025年 10
+2025年发生了什么事情 10
+2025年有什么大事 10
+=== v51_open_questions ===
+test_01_annual_variants (__main__.OpenQuestions.test_01_annual_variants) ... ok
+test_02_event_vs_publication (__main__.OpenQuestions.test_02_event_vs_publication) ... ok
+test_03_candidate_not_false_coverage (__main__.OpenQuestions.test_03_candidate_not_false_coverage) ... ok
+test_04_unrelated (__main__.OpenQuestions.test_04_unrelated) ... ok
+test_05_no_scope_escape (__main__.OpenQuestions.test_05_no_scope_escape) ... ok
+test_06_open_questions (__main__.OpenQuestions.test_06_open_questions) ... ok
+test_07_full_scope_dense_recall (__main__.OpenQuestions.test_07_full_scope_dense_recall) ... ok
+test_08_incremental_index (__main__.OpenQuestions.test_08_incremental_index) ... ok
+test_09_seed_preserves_existing (__main__.OpenQuestions.test_09_seed_preserves_existing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.397s
+
+OK
+=== generator_fix ===
+test_q4_pointer (__main__.Fix.test_q4_pointer) ... ok
+test_verified_remote_names_and_metadata_independence (__main__.Fix.test_verified_remote_names_and_metadata_independence) ... ok
+
+----------------------------------------------------------------------
+Ran 2 tests in 0.002s
+
+OK
+=== setup_recovery ===
+test_404_fallback (__main__.Recovery.test_404_fallback) ... Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+file.bin: missing: HTTP Error 404: Not Found
+Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_checksum_retry (__main__.Recovery.test_checksum_retry) ... Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+file.bin: integrity: Checksum or file format mismatch; restarting from clean file
+Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+file.bin: integrity: Checksum or file format mismatch; restarting from clean file
+Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_disk_shortage (__main__.Recovery.test_disk_shortage) ... file.bin: disk: Not enough free disk; free space and retry. Partial retained.
+ok
+test_existing_corrupt_quarantine (__main__.Recovery.test_existing_corrupt_quarantine) ... Invalid file quarantined: file.bin.invalid-1797477640189456034
+Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_existing_partial (__main__.Recovery.test_existing_partial) ... Download file.bin via 127.0.0.1:40963 / direct, resume 1 MiB
+Verified file.bin
+ok
+test_html_fallback (__main__.Recovery.test_html_fallback) ... Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+file.bin: invalid_response: HTML returned instead of model
+Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_http_categories (__main__.Recovery.test_http_categories) ... ok
+test_pip_categories (__main__.Recovery.test_pip_categories) ... ok
+test_pip_local_network_paths (__main__.Recovery.test_pip_local_network_paths) ... ok
+test_range_ignored (__main__.Recovery.test_range_ignored) ... Download file.bin via 127.0.0.1:40963 / direct, resume 1 MiB
+Verified file.bin
+ok
+test_resume_after_disconnect (__main__.Recovery.test_resume_after_disconnect) ... Download file.bin via 127.0.0.1:40963 / direct, resume 0 MiB
+file.bin: network: Response interrupted; resume next attempt
+Download file.bin via 127.0.0.1:40963 / direct, resume 2 MiB
+Verified file.bin
+ok
+test_verified_reuse (__main__.Recovery.test_verified_reuse) ... Reuse file.bin
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.673s
+
+OK
+=== v52_conversations ===
+test_persist_isolate_and_delete (__main__.Conversations.test_persist_isolate_and_delete) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.301s
+
+OK
+=== v53_quality ===
+test_bad_dates_and_fields (__main__.Quality.test_bad_dates_and_fields) ... ok
+test_context_anchor_after_many_followups (__main__.Quality.test_context_anchor_after_many_followups) ... ok
+test_corrupt_vector_ignored (__main__.Quality.test_corrupt_vector_ignored) ... ok
+test_general_explicit_scope_stays_strict (__main__.Quality.test_general_explicit_scope_stays_strict) ... ok
+test_general_skips_retrieval (__main__.Quality.test_general_skips_retrieval) ... ok
+test_missing_doc_preview (__main__.Quality.test_missing_doc_preview) ... ok
+test_simulated_runtime_trim_and_length (__main__.Quality.test_simulated_runtime_trim_and_length) ... ok
+test_trim_preserves_unique_and_recomputes (__main__.Quality.test_trim_preserves_unique_and_recomputes) ... ok
+test_unavailable_model_excerpts (__main__.Quality.test_unavailable_model_excerpts) ... ok
+test_untrusted_context_removed (__main__.Quality.test_untrusted_context_removed) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.281s
+
+OK
+=== v54_workspace ===
+test_backup_contains_database (__main__.Workspace.test_backup_contains_database) ... ok
+test_comparison (__main__.Workspace.test_comparison) ... ok
+test_diagnostics (__main__.Workspace.test_diagnostics) ... ok
+test_diagnostics_missing (__main__.Workspace.test_diagnostics_missing) ... ok
+test_invalid_overview (__main__.Workspace.test_invalid_overview) ... ok
+test_move_document_duplicate_protected (__main__.Workspace.test_move_document_duplicate_protected) ... ok
+test_overview_all_sections (__main__.Workspace.test_overview_all_sections) ... ok
+test_practice_source (__main__.Workspace.test_practice_source) ... ok
+test_review_invalid (__main__.Workspace.test_review_invalid) ... ok
+test_review_persistence (__main__.Workspace.test_review_persistence) ... ok
+test_search_bounds (__main__.Workspace.test_search_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.382s
+
+OK
+=== v55_depth ===
+test_answer_units_and_date (__main__.Depth.test_answer_units_and_date) ... ok
+test_due_queue (__main__.Depth.test_due_queue) ... ok
+test_focused_overview (__main__.Depth.test_focused_overview) ... ok
+test_large_scope_supplement_requeries (__main__.Depth.test_large_scope_supplement_requeries) ... ok
+test_pair_actual_changed_content (__main__.Depth.test_pair_actual_changed_content) ... ok
+test_recover_overlap_and_source (__main__.Depth.test_recover_overlap_and_source) ... ok
+test_repeated_facts_and_percent (__main__.Depth.test_repeated_facts_and_percent) ... ok
+test_reranker_used_in_selection (__main__.Depth.test_reranker_used_in_selection) ... ok
+test_wrong_answer_not_mastered (__main__.Depth.test_wrong_answer_not_mastered) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.354s
+
+OK
+=== v56_answer_style ===
+test_annual_notice_and_excerpt (__main__.Style.test_annual_notice_and_excerpt) ... ok
+test_annual_prompt_source_dates_and_synthetic (__main__.Style.test_annual_prompt_source_dates_and_synthetic) ... ok
+test_general_body_untouched (__main__.Style.test_general_body_untouched) ... ok
+test_invalid_citation_not_hidden (__main__.Style.test_invalid_citation_not_hidden) ... ok
+test_no_evidence_short_and_no_scope_leak (__main__.Style.test_no_evidence_short_and_no_scope_leak) ... ok
+test_output_limit_not_duplicate_warning (__main__.Style.test_output_limit_not_duplicate_warning) ... ok
+test_preserve_real_qualification (__main__.Style.test_preserve_real_qualification) ... ok
+test_strict_prompt_no_diagnostics (__main__.Style.test_strict_prompt_no_diagnostics) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.317s
+
+OK

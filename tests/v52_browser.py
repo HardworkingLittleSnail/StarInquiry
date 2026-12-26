@@ -1,0 +1,53 @@
+"""Development test; requires Playwright + Chromium (not needed by end users)."""
+import os,sys,tempfile,subprocess,time,urllib.request
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+ROOT=Path(__file__).resolve().parents[1];out=ROOT/'docs'/'screenshots';out.mkdir(exist_ok=True)
+with tempfile.TemporaryDirectory() as data:
+    p=subprocess.Popen([sys.executable,'-m','uvicorn','app.main:app','--host','127.0.0.1','--port','8765'],cwd=ROOT,env=dict(os.environ,STAR_DATA=data),stdout=subprocess.DEVNULL,stderr=subprocess.DEVNULL)
+    try:
+        for i in range(100):
+            try:
+                urllib.request.urlopen('http://127.0.0.1:8765/api/health',timeout=1).close();break
+            except Exception:time.sleep(.2)
+        else:raise RuntimeError('Server startup failed')
+        with sync_playwright() as pw:
+            browser=pw.chromium.launch(executable_path=os.getenv('CHROMIUM_PATH','/usr/bin/chromium'),args=['--no-sandbox']);page=browser.new_page(viewport={'width':1440,'height':1000},device_scale_factor=1);errors=[];page.on('pageerror',lambda error:errors.append(str(error)))
+            # Test-only transport: render the actual static assets in about:blank,
+            # bridge fetch requests to the real backend; no direct navigation.
+            import httpx,base64
+            def forward(payload):
+                with httpx.Client(trust_env=False,timeout=20) as client:
+                    files=[];form={}
+                    for k,v in payload.get('form',[]):
+                        if isinstance(v,dict):files.append((k,(v['name'],base64.b64decode(v['data']),v['type'])))
+                        else:form[k]=v
+                    kw={'headers':payload.get('headers',{})}
+                    if files:kw.update(files=files,data=form)
+                    elif payload.get('body') is not None:kw['content']=payload['body']
+                    r=client.request(payload['method'],'http://127.0.0.1:8765'+payload['url'],**kw)
+                    return {'status':r.status_code,'body':r.text,'type':r.headers.get('content-type','text/plain')}
+            page.expose_function('testFetch',forward)
+            page.evaluate("""()=>{window.fetch=async (url,opts={})=>{let p={url,method:opts.method||'GET',headers:opts.headers||{}};if(opts.body instanceof FormData){p.form=[];for(let [k,v] of opts.body){if(v instanceof File){let a=new Uint8Array(await v.arrayBuffer());let s='';for(let x of a)s+=String.fromCharCode(x);p.form.push([k,{name:v.name,type:v.type,data:btoa(s)}])}else p.form.push([k,v])}}else p.body=opts.body;let r=await testFetch(p);return new Response(r.body,{status:r.status,headers:{'Content-Type':r.type}})};}""")
+            html=(ROOT/'static/index.html').read_text();html=html.replace('src="/logo.svg"','src="data:image/svg+xml;base64,'+base64.b64encode((ROOT/'static/logo.svg').read_bytes()).decode()+'"');html=html.replace('<link rel="stylesheet" href="/style.css?v=5.3.0">','<style>'+ (ROOT/'static/style.css').read_text()+'</style>').replace('<script src="/app.js?v=5.3.0" defer></script>','<script>'+ (ROOT/'static/app.js').read_text()+'</script>')
+            page.set_content(html);page.get_by_text('今天想了解什么？').wait_for();page.screenshot(path=str(out/'v52-home.png'))
+            def ask(q,n):
+                page.locator('#question').fill(q);page.locator('#send').click();page.wait_for_function(f"document.querySelectorAll('.chat-turn').length === {n} && !document.querySelector('#send').disabled",timeout=15000)
+            ask('2025年发生了什么？',1)
+            assert not page.locator('#evidence').is_visible();assert page.locator('.source-action').count()==1
+            ask('2026年发生了什么？',2)
+            assert page.locator('.user-message').count()==2;assert not page.locator('#evidence').is_visible();assert page.locator('#question').is_visible();page.screenshot(path=str(out/'v52-chat.png'))
+            page.locator('[data-evidence-turn="0"]').click();assert page.locator('#evidence').is_visible();assert page.locator('.evidence-item').count()>=1;page.screenshot(path=str(out/'v52-evidence.png'));page.keyboard.press('Escape');assert not page.locator('#evidence').is_visible()
+            page.locator('#side-new').click();page.get_by_text('今天想了解什么？').wait_for();assert page.locator('.chat-turn').count()==0;assert page.locator('.session-title').count()==1
+            page.locator('.session-title').first.click();page.wait_for_function("document.querySelectorAll('.chat-turn').length===2");assert not page.locator('#evidence').is_visible()
+            page.locator('.session-more').first.click();page.locator('#session-name').fill('年度回顾');page.locator('#rename-session button[type=submit], #rename-session button.primary').click();page.locator('.session-title').filter(has_text='年度回顾').wait_for()
+            # reset client state and fetch persisted conversation again
+            page.evaluate("resetThread(); loadSessions(); go('chat')");page.locator('.session-title').filter(has_text='年度回顾').wait_for();page.locator('.session-title').filter(has_text='年度回顾').click();page.wait_for_function("document.querySelectorAll('.chat-turn').length===2")
+            page.locator('nav button[data-page=analysis]').click();page.locator('#timeline-year').wait_for();page.wait_for_function("document.querySelector('.timeline-scroll').scrollHeight > document.querySelector('.timeline-scroll').clientHeight"); before=page.locator('.analysis-form').bounding_box()['height'];page.locator('.timeline-scroll').evaluate('(el)=>el.scrollTop=el.scrollHeight');assert page.locator('.analysis-form').bounding_box()['height']==before;page.screenshot(path=str(out/'v52-analysis.png'));page.locator('#timeline-year').select_option('2025');assert '2025' in page.locator('#timeline-list').inner_text()
+            page.locator('nav button[data-page=library]').click();page.locator('#new-kb').wait_for();assert '份资料' not in page.locator('.tile').first.inner_text();assert '片段数' not in page.locator('.table').inner_text()
+            for route,title in [('search','知识检索'),('teach','教学助手'),('system','系统中心')]:
+                page.locator('nav button[data-page='+route+']').click();page.get_by_role('heading',name=title,exact=True).wait_for()
+            page.set_viewport_size({'width':1366,'height':768});page.locator('nav button[data-page=chat]').click();page.locator('#question').wait_for();assert page.evaluate('document.documentElement.scrollWidth <= innerWidth');assert page.locator('#question').is_visible();page.screenshot(path=str(out/'v52-chat-1366.png'))
+            assert not errors,errors
+            browser.close();print('V5.2 UI integration: real backend bridge; 2 turns, hidden evidence, per-turn evidence, new session, persisted history, rename, timeline scroll and filter, library counters, six modules and 1366 layout passed.')
+    finally:p.terminate();p.wait(timeout=10)

@@ -1,0 +1,2 @@
+Delayed API 2200 ms; synchronous menu render measured: [{'id': 'system', 'ms': 4, 'heading': '系统中心', 'ok': True}, {'id': 'library', 'ms': 2, 'heading': '知识库管理', 'ok': True}, {'id': 'analysis', 'ms': 1, 'heading': '知识分析', 'ok': True}, {'id': 'teach', 'ms': 1, 'heading': '教学助手', 'ok': True}, {'id': 'search', 'ms': 1, 'heading': '知识检索', 'ok': True}]
+Wizard UI: device options, incompatible GPU disabled, selected model submitted, failure/retry and verified completion passed (mocked install).

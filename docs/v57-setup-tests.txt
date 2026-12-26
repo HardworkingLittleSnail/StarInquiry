@@ -1,0 +1,37 @@
+test_bad_choice (__main__.Setup.test_bad_choice) ... ok
+test_core_failure_no_success (__main__.Setup.test_core_failure_no_success) ... Wizard failure [dependencies]: core 依赖安装失败；查看 setup-dependencies.log
+ok
+test_cpu_gpu_commands (__main__.Setup.test_cpu_gpu_commands) ... ok
+test_cpu_profile (__main__.Setup.test_cpu_profile) ... ok
+test_explicit_fallback (__main__.Setup.test_explicit_fallback) ... Probe cuda/99: driver
+Probe cuda/16: driver
+Probe cuda/8: driver
+Probe vulkan/99: driver
+Probe vulkan/16: driver
+Probe vulkan/8: driver
+ok
+test_failed_probe_preserves_old_profile (__main__.Setup.test_failed_probe_preserves_old_profile) ... Probe cpu/0: bad
+Runtime cpu: bad
+Wizard failure [runtime]: bad
+ok
+test_fallback_disabled (__main__.Setup.test_fallback_disabled) ... Probe cuda/99: driver
+Probe cuda/16: driver
+Probe cuda/8: driver
+Wizard failure [runtime]: driver
+ok
+test_gpu_partial_layers_recover (__main__.Setup.test_gpu_partial_layers_recover) ... Probe cuda/99: out of memory
+ok
+test_insufficient_disk (__main__.Setup.test_insufficient_disk) ... ok
+test_insufficient_ram (__main__.Setup.test_insufficient_ram) ... ok
+test_insufficient_vram (__main__.Setup.test_insufficient_vram) ... ok
+test_missing_vc_repair_with_consent (__main__.Setup.test_missing_vc_repair_with_consent) ... ok
+test_model_catalog_exact (__main__.Setup.test_model_catalog_exact) ... ok
+test_optional_semantic_failure (__main__.Setup.test_optional_semantic_failure) ... ok
+test_safe_zip (__main__.Setup.test_safe_zip) ... ok
+test_selected_model_download (__main__.Setup.test_selected_model_download) ... ok
+test_unavailable_gpu (__main__.Setup.test_unavailable_gpu) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.019s
+
+OK

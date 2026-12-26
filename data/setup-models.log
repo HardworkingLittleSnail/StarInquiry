@@ -1,0 +1,219 @@
+2026-12-17 01:24:46 Metadata tls: api.github.com (configured)
+2026-12-17 01:24:47 Metadata forbidden: api.github.com (direct)
+2026-12-17 01:24:47 GitHub API unavailable; trying official pinned release b13360 (ZIP validation, no upstream SHA256 available).
+2026-12-17 01:24:47 Download llama-b13360-bin-win-cpu-x64.zip via github.com / configured, resume 0 MiB
+2026-12-17 01:24:52 llama-b13360-bin-win-cpu-x64.zip: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:24:52 Download llama-b13360-bin-win-cpu-x64.zip via github.com / direct, resume 0 MiB
+2026-12-17 01:25:09   1 MiB
+2026-12-17 01:25:34   2 MiB
+2026-12-17 01:25:57   3 MiB
+2026-12-17 01:26:33   4 MiB
+2026-12-17 01:26:47   5 MiB
+2026-12-17 01:27:05   6 MiB
+2026-12-17 01:27:27   7 MiB
+2026-12-17 01:27:46   8 MiB
+2026-12-17 01:28:06   9 MiB
+2026-12-17 01:28:32   10 MiB
+2026-12-17 01:28:55   11 MiB
+2026-12-17 01:29:17   12 MiB
+2026-12-17 01:29:39   13 MiB
+2026-12-17 01:30:11   14 MiB
+2026-12-17 01:30:45   15 MiB
+2026-12-17 01:31:20   16 MiB
+2026-12-17 01:31:49   17 MiB
+2026-12-17 01:32:25   18 MiB
+2026-12-17 01:32:54   19 MiB
+2026-12-17 01:33:32   20 MiB
+2026-12-17 01:34:11   21 MiB
+2026-12-17 01:34:42   22 MiB
+2026-12-17 01:35:08   23 MiB
+2026-12-17 01:35:27   24 MiB
+2026-12-17 01:35:46   25 MiB
+2026-12-17 01:35:59   26 MiB
+2026-12-17 01:35:59 Verified llama-b13360-bin-win-cpu-x64.zip
+2026-12-17 01:36:00 Metadata tls: huggingface.co (configured)
+2026-12-17 01:36:00 Metadata dns: huggingface.co (direct)
+2026-12-17 01:36:16 Metadata tls: hf-mirror.com (configured)
+2026-12-17 01:36:17 Generation model q5 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q5_K_M.gguf
+2026-12-17 01:36:17 Metadata tls: huggingface.co (configured)
+2026-12-17 01:36:17 Metadata dns: huggingface.co (direct)
+2026-12-17 01:36:23 Metadata tls: hf-mirror.com (configured)
+2026-12-17 01:36:24 Generation model q4 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 01:36:24 generator: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 01:36:24 Metadata tls: huggingface.co (configured)
+2026-12-17 01:36:24 Metadata dns: huggingface.co (direct)
+2026-12-17 01:36:29 Metadata tls: hf-mirror.com (configured)
+2026-12-17 01:36:29 Download tokenizer.json via huggingface.co / configured, resume 0 MiB
+2026-12-17 01:36:30 tokenizer.json: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:36:30 Download tokenizer.json via huggingface.co / direct, resume 0 MiB
+2026-12-17 01:36:30 tokenizer.json: dns: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 01:36:30 Download tokenizer.json via hf-mirror.com / configured, resume 0 MiB
+2026-12-17 01:36:34 tokenizer.json: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:36:34 Download tokenizer.json via hf-mirror.com / direct, resume 0 MiB
+2026-12-17 01:36:37 Verified tokenizer.json
+2026-12-17 01:36:37 Download model.onnx via huggingface.co / configured, resume 0 MiB
+2026-12-17 01:36:37 model.onnx: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:36:37 Download model.onnx via huggingface.co / direct, resume 0 MiB
+2026-12-17 01:36:38 model.onnx: dns: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 01:36:38 Download model.onnx via hf-mirror.com / configured, resume 0 MiB
+2026-12-17 01:36:42 model.onnx: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:36:42 Download model.onnx via hf-mirror.com / direct, resume 0 MiB
+2026-12-17 01:36:58   4 MiB / 23 MiB
+2026-12-17 01:37:11   8 MiB / 23 MiB
+2026-12-17 01:37:27   12 MiB / 23 MiB
+2026-12-17 01:37:41   15 MiB / 23 MiB
+2026-12-17 01:37:54   19 MiB / 23 MiB
+2026-12-17 01:38:07   23 MiB / 23 MiB
+2026-12-17 01:38:07 Verified model.onnx
+2026-12-17 01:38:08 Metadata network: huggingface.co (configured)
+2026-12-17 01:38:08 Metadata dns: huggingface.co (direct)
+2026-12-17 01:38:12 Metadata tls: hf-mirror.com (configured)
+2026-12-17 01:38:13 Download tokenizer.json via huggingface.co / configured, resume 0 MiB
+2026-12-17 01:38:13 tokenizer.json: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:38:13 Download tokenizer.json via huggingface.co / direct, resume 0 MiB
+2026-12-17 01:38:14 tokenizer.json: dns: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 01:38:14 Download tokenizer.json via hf-mirror.com / configured, resume 0 MiB
+2026-12-17 01:38:14 tokenizer.json: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:38:14 Download tokenizer.json via hf-mirror.com / direct, resume 0 MiB
+2026-12-17 01:38:29   16 MiB / 16 MiB
+2026-12-17 01:38:29 Verified tokenizer.json
+2026-12-17 01:38:29 Download model.onnx via huggingface.co / configured, resume 0 MiB
+2026-12-17 01:38:29 model.onnx: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:38:29 Download model.onnx via huggingface.co / direct, resume 0 MiB
+2026-12-17 01:38:29 model.onnx: dns: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-12-17 01:38:29 Download model.onnx via hf-mirror.com / configured, resume 0 MiB
+2026-12-17 01:38:29 model.onnx: tls: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1000)>
+2026-12-17 01:38:29 Download model.onnx via hf-mirror.com / direct, resume 0 MiB
+2026-12-17 01:38:43   8 MiB / 266 MiB
+2026-12-17 01:38:56   23 MiB / 266 MiB
+2026-12-17 01:39:08   40 MiB / 266 MiB
+2026-12-17 01:39:21   53 MiB / 266 MiB
+2026-12-17 01:39:30   64 MiB / 266 MiB
+2026-12-17 01:39:43   79 MiB / 266 MiB
+2026-12-17 01:39:55   95 MiB / 266 MiB
+2026-12-17 01:40:07   113 MiB / 266 MiB
+2026-12-17 01:40:20   128 MiB / 266 MiB
+2026-12-17 01:40:32   146 MiB / 266 MiB
+2026-12-17 01:40:44   163 MiB / 266 MiB
+2026-12-17 01:40:57   181 MiB / 266 MiB
+2026-12-17 01:41:05   192 MiB / 266 MiB
+2026-12-17 01:41:18   208 MiB / 266 MiB
+2026-12-17 01:41:31   224 MiB / 266 MiB
+2026-12-17 01:41:43   241 MiB / 266 MiB
+2026-12-17 01:41:53   256 MiB / 266 MiB
+2026-12-17 01:42:03 Verified model.onnx
+2026-12-17 01:42:03 Partial setup. Retry via install-models.bat; see data/setup-models.log.
+2026-12-17 09:26:43 Runtime executable ready
+2026-12-17 09:26:43 Generation model q5 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q5_K_M.gguf
+2026-12-17 09:26:44 Generation model q4 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 09:26:44 generator: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 09:26:44 Reuse tokenizer.json
+2026-12-17 09:26:44 Reuse model.onnx
+2026-12-17 09:26:45 Reuse tokenizer.json
+2026-12-17 09:26:45 Reuse model.onnx
+2026-12-17 09:26:45 Partial setup. Retry via install-models.bat; see data/setup-models.log.
+2026-12-17 09:30:09 Runtime executable ready
+2026-12-17 09:30:09 Generation model q5 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q5_K_M.gguf
+2026-12-17 09:30:10 Generation model q4 failed: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 09:30:10 generator: bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/Qwen3-4B-Instruct-2507-Q4_K_M.gguf
+2026-12-17 09:30:10 Reuse tokenizer.json
+2026-12-17 09:30:10 Reuse model.onnx
+2026-12-17 09:30:11 Reuse tokenizer.json
+2026-12-17 09:30:11 Reuse model.onnx
+2026-12-17 09:30:11 Partial setup. Retry via install-models.bat; see data/setup-models.log.
+2026-12-17 09:36:53 Download stable-4b-q4.gguf via huggingface.co / configured, resume 0 MiB
+2026-12-17 09:37:12   24 MiB / 2382 MiB
+2026-12-17 09:37:24   48 MiB / 2382 MiB
+2026-12-17 09:37:29   64 MiB / 2382 MiB
+2026-12-17 09:37:41   114 MiB / 2382 MiB
+2026-12-17 09:37:44   128 MiB / 2382 MiB
+2026-12-17 09:37:56   170 MiB / 2382 MiB
+2026-12-17 09:38:03   192 MiB / 2382 MiB
+2026-12-17 09:38:15   235 MiB / 2382 MiB
+2026-12-17 09:38:20   256 MiB / 2382 MiB
+2026-12-17 09:38:32   317 MiB / 2382 MiB
+2026-12-17 09:38:33   320 MiB / 2382 MiB
+2026-12-17 09:38:45   379 MiB / 2382 MiB
+2026-12-17 09:38:46   384 MiB / 2382 MiB
+2026-12-17 09:38:58   439 MiB / 2382 MiB
+2026-12-17 09:39:00   448 MiB / 2382 MiB
+2026-12-17 09:39:12   506 MiB / 2382 MiB
+2026-12-17 09:39:13   512 MiB / 2382 MiB
+2026-12-17 09:39:25   556 MiB / 2382 MiB
+2026-12-17 09:39:31   576 MiB / 2382 MiB
+2026-12-17 09:39:43   597 MiB / 2382 MiB
+2026-12-17 09:39:56   621 MiB / 2382 MiB
+2026-12-17 09:42:50   640 MiB / 2382 MiB
+2026-12-17 09:43:02   688 MiB / 2382 MiB
+2026-12-17 09:43:19   690 MiB / 2382 MiB
+2026-12-17 09:43:19 stable-4b-q4.gguf: network: Response interrupted; resume next attempt
+2026-12-17 09:43:20 Download stable-4b-q4.gguf via huggingface.co / configured, resume 690 MiB
+2026-12-17 09:43:29   704 MiB / 2382 MiB
+2026-12-17 09:43:41   742 MiB / 2382 MiB
+2026-12-17 09:43:47   768 MiB / 2382 MiB
+2026-12-17 09:43:59   820 MiB / 2382 MiB
+2026-12-17 09:44:02   832 MiB / 2382 MiB
+2026-12-17 09:44:14   886 MiB / 2382 MiB
+2026-12-17 09:44:16   896 MiB / 2382 MiB
+2026-12-17 09:44:28   949 MiB / 2382 MiB
+2026-12-17 09:44:31   960 MiB / 2382 MiB
+2026-12-17 09:44:43   1006 MiB / 2382 MiB
+2026-12-17 09:44:48   1024 MiB / 2382 MiB
+2026-12-17 09:45:00   1065 MiB / 2382 MiB
+2026-12-17 09:45:07   1088 MiB / 2382 MiB
+2026-12-17 09:45:19   1130 MiB / 2382 MiB
+2026-12-17 09:45:26   1152 MiB / 2382 MiB
+2026-12-17 09:45:38   1189 MiB / 2382 MiB
+2026-12-17 09:45:46   1216 MiB / 2382 MiB
+2026-12-17 09:45:59   1263 MiB / 2382 MiB
+2026-12-17 09:46:03   1280 MiB / 2382 MiB
+2026-12-17 09:46:15   1328 MiB / 2382 MiB
+2026-12-17 09:46:20   1344 MiB / 2382 MiB
+2026-12-17 09:46:32   1397 MiB / 2382 MiB
+2026-12-17 09:46:35   1408 MiB / 2382 MiB
+2026-12-17 09:46:47   1461 MiB / 2382 MiB
+2026-12-17 09:46:50   1472 MiB / 2382 MiB
+2026-12-17 09:47:18 stable-4b-q4.gguf: timeout: The read operation timed out
+2026-12-17 09:47:20 Download stable-4b-q4.gguf via huggingface.co / direct, resume 1483 MiB
+2026-12-17 09:48:02 stable-4b-q4.gguf: timeout: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+2026-12-17 09:48:03 Download stable-4b-q4.gguf via huggingface.co / direct, resume 1483 MiB
+2026-12-17 09:48:45 stable-4b-q4.gguf: timeout: <urlopen error [WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。>
+2026-12-17 09:48:47 Download stable-4b-q4.gguf via hf-mirror.com / configured, resume 1483 MiB
+2026-12-17 09:49:06   1508 MiB / 2382 MiB
+2026-12-17 09:49:14   1536 MiB / 2382 MiB
+2026-12-17 09:49:26   1596 MiB / 2382 MiB
+2026-12-17 09:49:26   1600 MiB / 2382 MiB
+2026-12-17 09:49:39   1662 MiB / 2382 MiB
+2026-12-17 09:49:39   1664 MiB / 2382 MiB
+2026-12-17 09:49:52   1717 MiB / 2382 MiB
+2026-12-17 09:49:54   1728 MiB / 2382 MiB
+2026-12-17 09:50:06   1763 MiB / 2382 MiB
+2026-12-17 09:50:14   1792 MiB / 2382 MiB
+2026-12-17 09:50:26   1842 MiB / 2382 MiB
+2026-12-17 09:50:29   1856 MiB / 2382 MiB
+2026-12-17 09:50:41   1904 MiB / 2382 MiB
+2026-12-17 09:50:45   1920 MiB / 2382 MiB
+2026-12-17 09:50:57   1969 MiB / 2382 MiB
+2026-12-17 09:51:01   1984 MiB / 2382 MiB
+2026-12-17 09:51:13   2016 MiB / 2382 MiB
+2026-12-17 09:51:25   2042 MiB / 2382 MiB
+2026-12-17 09:51:28   2048 MiB / 2382 MiB
+2026-12-17 09:51:40   2077 MiB / 2382 MiB
+2026-12-17 09:51:53   2104 MiB / 2382 MiB
+2026-12-17 09:51:57   2112 MiB / 2382 MiB
+2026-12-17 09:52:09   2136 MiB / 2382 MiB
+2026-12-17 09:52:21   2160 MiB / 2382 MiB
+2026-12-17 09:52:28   2176 MiB / 2382 MiB
+2026-12-17 09:52:40   2212 MiB / 2382 MiB
+2026-12-17 09:52:48   2240 MiB / 2382 MiB
+2026-12-17 09:53:00   2292 MiB / 2382 MiB
+2026-12-17 09:53:03   2304 MiB / 2382 MiB
+2026-12-17 09:53:15   2364 MiB / 2382 MiB
+2026-12-17 09:53:16   2368 MiB / 2382 MiB
+2026-12-17 09:53:24 Verified stable-4b-q4.gguf
+2026-12-17 09:53:24 Requested components ready
+2026-12-17 11:50:25 Reuse stable-4b-q4.gguf
+2026-12-17 11:50:37 Reuse tokenizer.json
+2026-12-17 11:50:37 Reuse model.onnx
+2026-12-17 11:50:37 Reuse tokenizer.json
+2026-12-17 11:50:37 Reuse model.onnx

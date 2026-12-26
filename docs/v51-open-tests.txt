@@ -1,0 +1,14 @@
+test_01_annual_variants (__main__.OpenQuestions.test_01_annual_variants) ... ok
+test_02_event_vs_publication (__main__.OpenQuestions.test_02_event_vs_publication) ... ok
+test_03_candidate_not_false_coverage (__main__.OpenQuestions.test_03_candidate_not_false_coverage) ... ok
+test_04_unrelated (__main__.OpenQuestions.test_04_unrelated) ... ok
+test_05_no_scope_escape (__main__.OpenQuestions.test_05_no_scope_escape) ... ok
+test_06_open_questions (__main__.OpenQuestions.test_06_open_questions) ... ok
+test_07_full_scope_dense_recall (__main__.OpenQuestions.test_07_full_scope_dense_recall) ... ok
+test_08_incremental_index (__main__.OpenQuestions.test_08_incremental_index) ... ok
+test_09_seed_preserves_existing (__main__.OpenQuestions.test_09_seed_preserves_existing) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.413s
+
+OK

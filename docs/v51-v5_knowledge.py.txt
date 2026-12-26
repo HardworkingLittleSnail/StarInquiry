@@ -1,0 +1,18 @@
+test_01_corpus (__main__.V5.test_01_corpus) ... ok
+test_02_year_query (__main__.V5.test_02_year_query) ... ok
+test_03_year_fallback (__main__.V5.test_03_year_fallback) ... ok
+test_04_latest (__main__.V5.test_04_latest) ... ok
+test_05_event_publication_separation (__main__.V5.test_05_event_publication_separation) ... ok
+test_06_strict_scope (__main__.V5.test_06_strict_scope) ... ok
+test_07_general_route (__main__.V5.test_07_general_route) ... ok
+test_08_pack_rights_duplicate (__main__.V5.test_08_pack_rights_duplicate) ... ok
+test_09_seed_idempotent (__main__.V5.test_09_seed_idempotent) ... ok
+test_10_large_fts_shortlist (__main__.V5.test_10_large_fts_shortlist) ... ok
+test_11_missing_year (__main__.V5.test_11_missing_year) ... ok
+test_12_topic_events (__main__.V5.test_12_topic_events) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.497s
+
+OK
+Coverage: {"formal_documents": 56, "categories": {"基础理论": 3, "中国国防历史": 3, "世界国防历史": 2, "法律法规": 4, "国防教育": 9, "科技科普": 2, "国家安全教育": 5, "国际安全知识": 4, "国防文化": 5, "年度公开事件": 14, "公共安全教育": 3, "教学研究": 2}, "event_years": {"1945": 2, "2001": 2, "2002": 1, "2007": 1, "2009": 1, "2014": 2, "2015": 1, "2016": 1, "2018": 1, "2019": 3, "2020": 3, "2023": 2, "2024": 8, "2025": 15, "2026": 13}, "latest_known_publication": "2026-12-14", "starter_reviewed_on": "2026-12-17", "note": "数量和时间覆盖并不代表知识完整。来源摘要不是原文；未自动联网抓取。"}

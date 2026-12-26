@@ -1,0 +1,1 @@
+Browser smoke: all six pages, date-filter search, evidence panel without LLM, import, resource metrics, 1366px layout passed; no browser JS errors.

@@ -1,0 +1,4 @@
+{"id":"dev-01","request":{"question":"2025年课程总学时、实践学时、实践占比和考核方式是什么？","kb_ids":["demo"],"time_filter":{"field":"publication","start":"2025-01-01","end":"2025-12-31"}},"gold":{"points":["32学时","12学时","37.5%","过程考核与期末考试相结合"],"answerable":true,"source":"2025年合成课程方案.md"}}
+{"id":"dev-02","request":{"question":"2022年课程总学时是多少？","kb_ids":["demo"],"time_filter":{"field":"publication","start":"2022-01-01","end":"2022-12-31"}},"gold":{"points":["24学时"],"answerable":true,"source":"2022年合成课程方案.md"}}
+{"id":"dev-03","request":{"question":"对比2022年和2025年课程总学时和考核方式","kb_ids":["demo"]},"gold":{"points":["2022年24学时","2025年32学时","2022年期末考试","2025年过程考核与期末考试相结合"],"answerable":true}}
+{"id":"dev-04","request":{"question":"课程总学时是多少？","kb_ids":["demo"],"time_filter":{"field":"publication","start":"2010-01-01","end":"2010-12-31"}},"gold":{"points":[],"answerable":false}}

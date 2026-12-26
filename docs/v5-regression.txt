@@ -1,0 +1,21 @@
+test_01_home_and_status (__main__.Smoke.test_01_home_and_status) ... ok
+test_02_date_filter (__main__.Smoke.test_02_date_filter) ... ok
+test_03_needs_facts (__main__.Smoke.test_03_needs_facts) ... ok
+test_04_invalid_claim (__main__.Smoke.test_04_invalid_claim) ... ok
+test_05_import_duplicate_delete (__main__.Smoke.test_05_import_duplicate_delete) ... ok
+test_06_invalid_upload (__main__.Smoke.test_06_invalid_upload) ... ok
+test_07_no_evidence_stream (__main__.Smoke.test_07_no_evidence_stream) ... ok
+test_08_model_unavailable (__main__.Smoke.test_08_model_unavailable) ... ok
+test_09_snapshot_and_preview (__main__.Smoke.test_09_snapshot_and_preview) ... ok
+test_10_scope_unknown_date (__main__.Smoke.test_10_scope_unknown_date) ... ok
+test_11_reject_reversed_dates (__main__.Smoke.test_11_reject_reversed_dates) ... ok
+test_12_document_task (__main__.Smoke.test_12_document_task) ... ok
+test_13_origin_guard (__main__.Smoke.test_13_origin_guard) ... ok
+test_14_cross_year (__main__.Smoke.test_14_cross_year) ... ok
+test_15_metadata_update (__main__.Smoke.test_15_metadata_update) ... ok
+test_16_explicit_scope_conflict (__main__.Smoke.test_16_explicit_scope_conflict) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.306s
+
+OK

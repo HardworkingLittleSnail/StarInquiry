@@ -1,0 +1,44 @@
+test_404_fallback (__main__.Recovery.test_404_fallback) ... Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+file.bin: missing: HTTP Error 404: Not Found
+Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_checksum_retry (__main__.Recovery.test_checksum_retry) ... Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+file.bin: integrity: Checksum or file format mismatch; restarting from clean file
+Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+file.bin: integrity: Checksum or file format mismatch; restarting from clean file
+Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_disk_shortage (__main__.Recovery.test_disk_shortage) ... file.bin: disk: Not enough free disk; free space and retry. Partial retained.
+ok
+test_existing_corrupt_quarantine (__main__.Recovery.test_existing_corrupt_quarantine) ... Invalid file quarantined: file.bin.invalid-1797470805807581039
+Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_existing_partial (__main__.Recovery.test_existing_partial) ... Download file.bin via 127.0.0.1:35811 / direct, resume 1 MiB
+Verified file.bin
+ok
+test_html_fallback (__main__.Recovery.test_html_fallback) ... Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+file.bin: invalid_response: HTML returned instead of model
+Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+Verified file.bin
+ok
+test_http_categories (__main__.Recovery.test_http_categories) ... ok
+test_pip_categories (__main__.Recovery.test_pip_categories) ... ok
+test_pip_local_network_paths (__main__.Recovery.test_pip_local_network_paths) ... ok
+test_range_ignored (__main__.Recovery.test_range_ignored) ... Download file.bin via 127.0.0.1:35811 / direct, resume 1 MiB
+Verified file.bin
+ok
+test_resume_after_disconnect (__main__.Recovery.test_resume_after_disconnect) ... Download file.bin via 127.0.0.1:35811 / direct, resume 0 MiB
+file.bin: network: Response interrupted; resume next attempt
+Download file.bin via 127.0.0.1:35811 / direct, resume 2 MiB
+Verified file.bin
+ok
+test_verified_reuse (__main__.Recovery.test_verified_reuse) ... Reuse file.bin
+ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.699s
+
+OK

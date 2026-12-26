@@ -1,0 +1,216 @@
+{
+  "_id": "6501da361671f7186dc8c0bd",
+  "id": "Xenova/bge-reranker-base",
+  "private": false,
+  "pipeline_tag": "text-ranking",
+  "library_name": "transformers.js",
+  "tags": [
+    "transformers.js",
+    "onnx",
+    "xlm-roberta",
+    "text-classification",
+    "sentence-transformers",
+    "text-ranking",
+    "base_model:BAAI/bge-reranker-base",
+    "base_model:quantized:BAAI/bge-reranker-base",
+    "text-embeddings-inference",
+    "endpoints_compatible",
+    "region:us"
+  ],
+  "downloads": 15512,
+  "likes": 5,
+  "modelId": "Xenova/bge-reranker-base",
+  "author": "Xenova",
+  "sha": "280bcc27a84e0b898c251e06fddb25171bd9b101",
+  "lastModified": "2025-06-30T19:07:27.000Z",
+  "gated": false,
+  "disabled": false,
+  "mask_token": "<mask>",
+  "widgetData": [
+    {
+      "query": "Which planet is known as the Red Planet?",
+      "texts": [
+        "Venus is often called Earth's twin because of its similar size and proximity.",
+        "Mars, known for its reddish appearance, is often referred to as the Red Planet.",
+        "Jupiter, the largest planet in our solar system, has a prominent red spot.",
+        "Saturn, famous for its rings, is sometimes mistaken for the Red Planet."
+      ]
+    }
+  ],
+  "model-index": null,
+  "config": {
+    "architectures": [
+      "XLMRobertaForSequenceClassification"
+    ],
+    "model_type": "xlm-roberta",
+    "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": {
+        "__type": "AddedToken",
+        "content": "<mask>",
+        "lstrip": true,
+        "normalized": true,
+        "rstrip": false,
+        "single_word": false
+      }
+    }
+  },
+  "cardData": {
+    "base_model": "BAAI/bge-reranker-base",
+    "library_name": "transformers.js",
+    "tags": [
+      "sentence-transformers"
+    ],
+    "pipeline_tag": "text-ranking"
+  },
+  "transformersInfo": {
+    "auto_model": "AutoModelForSequenceClassification",
+    "pipeline_tag": "text-classification",
+    "processor": "AutoTokenizer"
+  },
+  "siblings": [
+    {
+      "rfilename": ".gitattributes",
+      "blobId": "52373fe24473b1aa44333d318f578ae6bf04b49b",
+      "size": 1570
+    },
+    {
+      "rfilename": "README.md",
+      "blobId": "072c49b628a2516dddbd1bb91ce17d4f58e66d20",
+      "size": 1135
+    },
+    {
+      "rfilename": "config.json",
+      "blobId": "ef36f7221740ddc57b6cfae14977840d1fc0fc95",
+      "size": 782
+    },
+    {
+      "rfilename": "onnx/model.onnx",
+      "blobId": "7cffd43d08010a85ce68bd21bb82b64976a0caff",
+      "size": 1112459588,
+      "lfs": {
+        "sha256": "15b9a8c3da82eddf263df571281166e00e9308fe19d077084b642ebfcaf06d2b",
+        "size": 1112459588,
+        "pointerSize": 135
+      }
+    },
+    {
+      "rfilename": "onnx/model_bnb4.onnx",
+      "blobId": "2858c001ebbe5f0a3e11069012aa8932653ab505",
+      "size": 820541785,
+      "lfs": {
+        "sha256": "2d5bc0b5c87a0e6c243dff7ccf50aeb396a92bdad0d8b6126c8ac551584c765b",
+        "size": 820541785,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_fp16.onnx",
+      "blobId": "8651aed1b27ef2e4f76bc715d6019542539cc770",
+      "size": 556462150,
+      "lfs": {
+        "sha256": "abab42dea13b5245198d510469deceb45ac60e670a8b1cbd1a7dcb77d494c16e",
+        "size": 556462150,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_int8.onnx",
+      "blobId": "d3b95e7191f0d5debeea4a061a7c018f8cd158d4",
+      "size": 278825308,
+      "lfs": {
+        "sha256": "2059d8ef0b6e935b4845e11b38c9af9e9e2e7b91f69fc99efe03254e0a7da8d3",
+        "size": 278825308,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_q4.onnx",
+      "blobId": "f262d5c723c30083d6775ffe50de7b4df6ef56e8",
+      "size": 825849673,
+      "lfs": {
+        "sha256": "d17d795bad1d16cc75c5ff8949192da41b61e203188f923ce157eeacd7222e5f",
+        "size": 825849673,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_q4f16.onnx",
+      "blobId": "284fa483ba810ef4c1f1f79bf753c25d9e027da6",
+      "size": 434321936,
+      "lfs": {
+        "sha256": "0d96115eaf3fc0110f3c5908bb9925e81459c25ce77f9ca07c4531171327f817",
+        "size": 434321936,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_quantized.onnx",
+      "blobId": "14719861ece3e704fd414f1b0578d7187835c535",
+      "size": 279301077,
+      "lfs": {
+        "sha256": "dd98f3e67837d23210a6b7550c08cced4f61845b940ac45be3565840a10f3244",
+        "size": 279301077,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "onnx/model_uint8.onnx",
+      "blobId": "fe2dd39a6a8176c34b199e1689619e953bd7a785",
+      "size": 278825337,
+      "lfs": {
+        "sha256": "e62181cc56d06ce71e4e4ba08dbf66ea5f1e181488b42bc6276446d810c8982a",
+        "size": 278825337,
+        "pointerSize": 134
+      }
+    },
+    {
+      "rfilename": "quantize_config.json",
+      "blobId": "8aab7a5cc0d8e986a155ea2cab56f64e043f0766",
+      "size": 882
+    },
+    {
+      "rfilename": "sentencepiece.bpe.model",
+      "blobId": "7a3f40a75f870bc1f21700cd414dc2acc431583c",
+      "size": 5069051,
+      "lfs": {
+        "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+        "size": 5069051,
+        "pointerSize": 132
+      }
+    },
+    {
+      "rfilename": "special_tokens_map.json",
+      "blobId": "68171d1ff68b731a33d119708476692c094a466b",
+      "size": 279
+    },
+    {
+      "rfilename": "tokenizer.json",
+      "blobId": "049c11e136035ca76208375905ec98d7667fa8cb",
+      "size": 17098079,
+      "lfs": {
+        "sha256": "48564c5c7d3fa64d85d95e65414a542385f88b0f128fd8d4163fd7a57f2be05c",
+        "size": 17098079,
+        "pointerSize": 133
+      }
+    },
+    {
+      "rfilename": "tokenizer_config.json",
+      "blobId": "059214673d9d6d2ee319411e2ffec8c024b816d5",
+      "size": 443
+    }
+  ],
+  "spaces": [
+    "masahiroid/ruri-atlas",
+    "Beemer0/CanLex"
+  ],
+  "createdAt": "2023-09-13T15:50:14.000Z",
+  "usedStorage": 4608753984,
+  "hashAlgorithm": "sha1",
+  "storageVersion": 1
+}

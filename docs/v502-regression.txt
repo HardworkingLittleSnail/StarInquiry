@@ -1,0 +1,22 @@
+test_explicit_scope (__main__.Annual.test_explicit_scope) ... ok
+test_missing_year (__main__.Annual.test_missing_year) ... ok
+test_no_annual_false_positive (__main__.Annual.test_no_annual_false_positive) ... ok
+test_release (__main__.Annual.test_release) ... ok
+test_short_and_paraphrase (__main__.Annual.test_short_and_paraphrase) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.309s
+
+OK
+2025年发生了什么 7
+2025年发生了什么？ 7
+2025年发生了哪些 7
+2025年发生了什么事 7
+2025年都发生了什么 7
+2025年发生什么 7
+2025年有什么重要的事情 7
+请问2025年发生了什么呢 7
+2025年大事记 7
+回顾2025年 7
+2025年发生了什么事情 7
+2025年有什么大事 7

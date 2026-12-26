@@ -1,0 +1,52 @@
+{
+  "runtime": {
+    "release": "b13360",
+    "sha256": "7a730936b8d45c2762b2a62f9028d51c6a5c26ecaf5784869d76fd3b2319d2dd",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b13360/llama-b13360-bin-win-cpu-x64.zip"
+  },
+  "runtime_exe": "runtime/cpu-b13360/llama-server.exe",
+  "models/embedding/tokenizer.json": {
+    "repo": "Xenova/bge-small-zh-v1.5",
+    "filename": "tokenizer.json",
+    "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+    "sha256": "48cea5d44424912a6fd1ea647bf4fe50b55ab8b1e5879c3275f80e339e8fae26",
+    "size": 439125,
+    "upstream_sha256": null,
+    "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/tokenizer.json"
+  },
+  "models/embedding/model.onnx": {
+    "repo": "Xenova/bge-small-zh-v1.5",
+    "filename": "onnx/model_quantized.onnx",
+    "revision": "75c43b069aac4d136ba6bc1122f995fedcfd2781",
+    "sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+    "size": 24010842,
+    "upstream_sha256": "15b717c382bcb518ba457b93ea6850ede7f4f1cd8937454aa06972366cd19bcc",
+    "url": "https://huggingface.co/Xenova/bge-small-zh-v1.5/resolve/75c43b069aac4d136ba6bc1122f995fedcfd2781/onnx/model_quantized.onnx"
+  },
+  "models/reranker/tokenizer.json": {
+    "repo": "Xenova/bge-reranker-base",
+    "filename": "tokenizer.json",
+    "revision": "280bcc27a84e0b898c251e06fddb25171bd9b101",
+    "sha256": "48564c5c7d3fa64d85d95e65414a542385f88b0f128fd8d4163fd7a57f2be05c",
+    "size": 17098079,
+    "upstream_sha256": "48564c5c7d3fa64d85d95e65414a542385f88b0f128fd8d4163fd7a57f2be05c",
+    "url": "https://huggingface.co/Xenova/bge-reranker-base/resolve/280bcc27a84e0b898c251e06fddb25171bd9b101/tokenizer.json"
+  },
+  "models/reranker/model.onnx": {
+    "repo": "Xenova/bge-reranker-base",
+    "filename": "onnx/model_quantized.onnx",
+    "revision": "280bcc27a84e0b898c251e06fddb25171bd9b101",
+    "sha256": "dd98f3e67837d23210a6b7550c08cced4f61845b940ac45be3565840a10f3244",
+    "size": 279301077,
+    "upstream_sha256": "dd98f3e67837d23210a6b7550c08cced4f61845b940ac45be3565840a10f3244",
+    "url": "https://huggingface.co/Xenova/bge-reranker-base/resolve/280bcc27a84e0b898c251e06fddb25171bd9b101/onnx/model_quantized.onnx"
+  },
+  "models/stable-4b-q4.gguf": {
+    "repo": "bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF",
+    "filename": "Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf",
+    "sha256": "2fde00ce69dd4899c70d020845e2638353015bba0fdf161b3eb965f2bca4464e",
+    "size": 2497280736,
+    "url": "https://huggingface.co/bartowski/Qwen_Qwen3-4B-Instruct-2507-GGUF/resolve/main/Qwen_Qwen3-4B-Instruct-2507-Q4_K_M.gguf"
+  },
+  "runtime_backend": "cpu"
+}

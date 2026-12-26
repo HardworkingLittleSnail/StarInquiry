@@ -1,0 +1,19 @@
+{
+  "state": "ready",
+  "components": {
+    "runtime": {
+      "state": "ready",
+      "backend": "cpu"
+    },
+    "generator": {
+      "state": "ready",
+      "model": "stable-4b-q4.gguf"
+    },
+    "embedding": {
+      "state": "ready"
+    },
+    "reranker": {
+      "state": "ready"
+    }
+  }
+}

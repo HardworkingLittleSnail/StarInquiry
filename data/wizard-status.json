@@ -1,0 +1,21 @@
+{
+  "phase": "ready",
+  "step": "complete",
+  "message": "安装完成，真实模型试推理已通过",
+  "warnings": [],
+  "profile": {
+    "model": "4b-q4",
+    "backend": "cpu",
+    "fallback": true,
+    "semantic": true,
+    "vc_repair": true,
+    "actual_backend": "cpu",
+    "layers": 0,
+    "threads": 8,
+    "model_file": "stable-4b-q4.gguf",
+    "runtime_exe": "runtime/cpu-b13360/llama-server.exe",
+    "verified": true,
+    "release": "5.7.0",
+    "warnings": []
+  }
+}

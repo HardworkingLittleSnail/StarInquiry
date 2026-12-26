@@ -1,0 +1,18 @@
+@echo off
+setlocal
+cd /d "%~dp0"
+call ensure-python312.bat
+if errorlevel 1 goto failed
+set "VENV_PY=.venv312\Scripts\python.exe"
+"%VENV_PY%" scripts\setup_models.py %*
+set "MODEL_RC=%ERRORLEVEL%"
+"%VENV_PY%" scripts\install_dependencies.py all
+if errorlevel 1 goto failed
+if not "%MODEL_RC%"=="0" goto failed
+echo Models installed. Restart start.bat.
+pause
+exit /b 0
+:failed
+echo Partial or failed setup. Read data\setup-models.log and data\setup-dependencies.log. Retry preserves partial files.
+pause
+exit /b 1
